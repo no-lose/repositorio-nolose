@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Repositorio Digital Educativo</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link rel="stylesheet" href="miestilos.css">
+</head>
+
+<body>
+
+<div class="contenedor">
+
+    <header class="header">
+
+        <div class="logo-titulo">
+            <img src="https://static.wixstatic.com/media/d96502_c7db4c5616ad41848b6685843105df6d~mv2.png/v1/fill/w_226,h_234,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/d96502_c7db4c5616ad41848b6685843105df6d~mv2.png" alt="Logo" class="logo">
+
+            <span>Repositorio Digital Educativo</span>
+        </div>
+
+        <nav class="menu">
+            <a href="Minicio.html">Inicio</a>
+            <a href="Miproyecto.html">Proyecto PAEC</a>
+            <a href="Mimate.html">Pensamiento lógico matemático</a>
+            <a href="Micomprension.html">Comprensión lectora</a>
+            <a href="Miestructura.html">Estructura de la lengua</a>
+            <a href="Micontacto.html">Contacto</a>
+        </nav>
+
+     </header>
+     <section class="hero-matematicas">
+    <h1>Contacto y<br>Sugerencias</h1>
+    <p>
+        ¿Tienes alguna duda, comentario o sugerencia para mejorar nuestro repositorio?
+        Utiliza este buzón comunitario para compartir tus ideas con el equipo desarrollador.
+        Tu opinión nos ayuda a seguir creciendo y ofrecer mejores recursos educativos.
+    </p>
+</section>
+
+<div class="tema-card" style="max-width:850px; margin:40px auto;">
+
+    <div class="tema-header">
+        <div class="tema-numero">✉</div>
+        <h3>Formulario de Contacto</h3>
+    </div>
+
+    <form action="#" method="POST">
+
+        <div class="form-grupo">
+            <label for="nombre">Nombre Completo</label>
+            <input type="text"
+                   id="nombre"
+                   name="nombre"
+                   class="form-control"
+                   placeholder="Ej. Ana Gomez Perez"
+                   required>
+        </div>
+
+        <div class="form-grupo">
+            <label for="correo">Correo Electrónico</label>
+            <input type="email"
+                   id="correo"
+                   name="correo"
+                   class="form-control"
+                   placeholder="ejemplo@correo.com"
+                   required>
+        </div>
+
+        <div class="form-grupo">
+            <label for="rol">¿Quién nos visita?</label>
+            <select id="rol"
+                    name="rol"
+                    class="form-control"
+                    required>
+
+                <option value="">Selecciona una opción...</option>
+                <option value="estudiante">
+                    Estudiante de Secundaria / Aspirante
+                </option>
+                <option value="alumno-epo">
+                    Estudiante de la EPO 05
+                </option>
+                <option value="docente">
+                    Docente / Directivo
+                </option>
+                <option value="padre">
+                    Padre de Familia / Comunidad
+                </option>
+
+            </select>
+        </div>
+
+        <div class="form-grupo">
+            <label for="mensaje">Mensaje o Sugerencia</label>
+
+            <textarea
+                id="mensaje"
+                name="mensaje"
+                rows="8"
+                class="form-control"
+                placeholder="Escribe aquí tu comentario..."
+                required></textarea>
+        </div>
+
+        <button type="submit" class="btn-enviar">
+            Enviar Mensaje
+        </button>
+
+    </form>
+
+</div>
+</div>
+<br>
+<footer> 
+        <p>Equipo desarrollador: <strong>"Los No sé, tú dime"</strong></p>
+        <p>Sexto semestre - Generación 2023-2026</p>
+        <p>Fecha de elaboración: Mayo 2026</p>
+        <p>Síguenos en: <a class="social-link" href="https://www.facebook.com/EPO5.almoloya" target="_blank">Facebook</a></p>
+        <p>© Escuela Preparatoria Oficial Núm. 05</p>
+    </footer>
+</body>

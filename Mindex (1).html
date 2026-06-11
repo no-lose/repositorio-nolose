@@ -1,0 +1,347 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Repositorio Digital Educativo</title>
+    <style>
+        :root {
+    --primary-bg: #a1b5d8;
+    --page-bg: #fffcf7;
+    --sidebar-bg: #e4f0d0;
+    --pink-border: #738290;
+    --pink-accent: #c2d8b9;
+    --blue-icon: #738290;
+    --main-font: 'Arial', sans-serif;
+    --display-font: 'Georgia', serif;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body, html {
+    margin: 0;
+    padding: 0;
+    width: 100%;
+    height: 100vh;
+    font-family: var(--main-font);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: var(--primary-bg);
+    overflow: hidden;
+}
+
+.main-container {
+    width: 90vw;
+    max-width: 1100px;
+    height: 85vh;
+    max-height: 700px;
+    display: flex;
+    background-color: var(--page-bg);
+    border-radius: 24px;
+    overflow: hidden;
+    border: 4px solid var(--pink-border);
+    position: relative;
+    box-shadow: 0 10px 30px rgba(115,130,144,.25);
+}
+
+.sidebar {
+    width: 90px;
+    background-color: var(--sidebar-bg);
+    border-right: 4px solid var(--pink-border);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-between;
+    padding: 80px 0 30px 0;
+    z-index: 10;
+}
+
+.icons-group {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 25px;
+    width: 100%;
+}
+
+.icon-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    color: var(--blue-icon);
+    text-align: center;
+}
+
+.icon-symbol {
+    font-size: 22px;
+    margin-bottom: 4px;
+}
+
+.icon-label {
+    font-size: 8px;
+    font-weight: bold;
+    text-transform: uppercase;
+    letter-spacing: .5px;
+    line-height: 1.1;
+}
+
+.swatches-icon {
+    display: flex;
+    gap: 6px;
+    margin-top: 10px;
+}
+
+.swatch {
+    width: 16px;
+    height: 16px;
+    border: 2px solid var(--blue-icon);
+}
+
+.swatch.pink {
+    background-color: var(--pink-accent);
+}
+
+.swatch.yellow {
+    background-color: var(--page-bg);
+}
+
+.page-content {
+    flex-grow: 1;
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 40px;
+}
+
+.page-header {
+    width: 100%;
+    position: absolute;
+    top: 0;
+    left: 0;
+    z-index: 20;
+}
+
+.tab {
+    background-color: var(--page-bg);
+    border: 4px solid var(--pink-border);
+    padding: 8px 24px;
+    font-weight: bold;
+    color: var(--blue-icon);
+    font-size: 14px;
+}
+
+.tab.left {
+    position: absolute;
+    top: -4px;
+    left: 20px;
+    border-radius: 0 0 16px 16px;
+    text-transform: uppercase;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.tab.right {
+    position: absolute;
+    top: -4px;
+    right: 40px;
+    border-radius: 0 0 12px 12px;
+}
+
+.title-section {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 20px;
+}
+
+.title-box {
+    position: relative;
+    border: 3px solid var(--blue-icon);
+    padding: 30px 60px;
+    transform: rotate(-3deg);
+    background-color: rgba(255,252,247,.7);
+}
+
+.title-text {
+    font-family: var(--display-font);
+    font-size: 110px;
+    font-style: italic;
+    font-weight: bold;
+    margin: 0;
+    background: linear-gradient(
+        to bottom,
+        #738290,
+        #a1b5d8
+    );
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    position: relative;
+    line-height: 1;
+}
+
+.title-box .decoration {
+    position: absolute;
+    color: var(--blue-icon);
+    user-select: none;
+}
+
+.title-box .flower-small {
+    top: 40%;
+    left: -15px;
+    font-size: 18px;
+}
+
+.title-box .cloud {
+    bottom: -12px;
+    left: 40px;
+    font-size: 20px;
+}
+
+.title-box .flower-large {
+    top: -25px;
+    right: 40px;
+    font-size: 35px;
+}
+
+.title-box .cloud-outline {
+    top: 25%;
+    right: -15px;
+    font-size: 20px;
+}
+
+.title-box .resizer-handle {
+    bottom: -6px;
+    right: -6px;
+    font-size: 14px;
+}
+
+.pointer-icon {
+    position: absolute;
+    bottom: -25px;
+    right: -25px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    transform: rotate(-10deg);
+}
+
+.arrow-click {
+    font-size: 28px;
+    color: var(--pink-border);
+    transform: scaleX(-1);
+    margin-bottom: -5px;
+}
+
+.cross-click {
+    font-size: 16px;
+    color: var(--blue-icon);
+}
+
+.page-footer {
+    position: absolute;
+    bottom: 30px;
+    width: 100%;
+    text-align: center;
+    font-size: 14px;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    color: var(--blue-icon);
+    font-weight: bold;
+}
+
+.enter-btn {
+    background-color: var(--page-bg);
+    color: var(--blue-icon);
+    border: 3px solid var(--pink-border);
+    padding: 10px 30px;
+    font-weight: bold;
+    text-decoration: none;
+    border-radius: 20px;
+    letter-spacing: 1px;
+    transition: all 0.2s ease;
+    font-size: 14px;
+    z-index: 30;
+}
+
+.enter-btn:hover {
+    background-color: var(--pink-accent);
+    color: var(--blue-icon);
+    transform: scale(1.05);
+}
+    </style>
+</head>
+<body>
+
+    <div class="main-container">
+        <div class="sidebar">
+            <div class="icons-group">
+                <div class="icon-container">
+                    <span class="icon-symbol">🔳</span>
+                </div>
+                <div class="icon-container">
+                    <span class="icon-symbol"><b>Ps</b></span>
+                    <span class="icon-label">ADAPTABLE</span>
+                </div>
+                <div class="icon-container">
+                    <span class="icon-symbol"><b>Ai</b></span>
+                    <span class="icon-label">DETAIL-<br>ORIENTED</span>
+                </div>
+                <div class="icon-container">
+                    <span class="icon-symbol">©</span>
+                    <span class="icon-label">CREATIVE</span>
+                </div>
+                <div class="icon-container">
+                    <span class="icon-symbol">📁</span>
+                    <span class="icon-label">TIME<br>MANAGEMENT</span>
+                </div>
+            </div>
+            
+            <div class="swatches-icon">
+                <div class="swatch pink"></div>
+                <div class="swatch yellow"></div>
+            </div>
+        </div>
+
+        <div class="page-content">
+            <div class="page-header">
+                <div class="tab left">
+                    <span>⚙️</span> mimi
+                </div>
+                <div class="tab right">
+                    2026
+                </div>
+            </div>
+<div class="title-section" style="flex-direction: column; gap: 20px;">
+    <div class="title-box">
+        <span class="decoration flower-small">🌸</span>
+        <span class="decoration cloud">☁️</span>
+        <span class="decoration flower-large">☀️</span>
+        <span class="decoration cloud-outline">☁️</span>
+        
+        <h1 class="title-text">Repositorio Digital Educativo</h1>
+        
+        <span class="decoration resizer-handle">⬜</span>
+        
+        <div class="pointer-icon">
+            <span class="arrow-click">↖️</span>
+            <span class="cross-click">✛</span>
+        </div>
+    </div>
+
+    <a href="Minicio.html" class="enter-btn">INGRESAR</a>
+</div>
+
+            <footer class="page-footer">
+                Proyecto PAEC / 2023-2026 / No sé, tú dime
+            </footer>
+        </div>
+    </div>
+
+</body>
+</html> 
